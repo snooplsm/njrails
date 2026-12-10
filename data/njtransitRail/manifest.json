@@ -1,12 +1,12 @@
 {
   "agency": "njtransitRail",
   "builderAgency": "njtransit",
-  "generatedAt": "2026-12-06T20:00:08Z",
-  "gitSha": "02baad0383f9c6b6cec0d61a150377a064af3633",
+  "generatedAt": "2026-12-10T14:23:48Z",
+  "gitSha": "ae8a125a48a3ed9a30d33969179a85b27ef44ee5",
   "raptor": {
-    "bytes": 9384516,
+    "bytes": 8939084,
     "path": "data/njtransitRail/raptor_pack.hsrp",
-    "sha256": "101382088fb3545b63f44998ec97c5ab6ae5bff2c7ca76e619a9b2fffa2d868c",
+    "sha256": "d83bb2374ca883d72ab7421c89f1f31ace4b114c5cb2cb1fedb491a4f78c7cf6",
     "url": "https://snooplsm.github.io/njrails/data/njtransitRail/raptor_pack.hsrp"
   },
   "schemaVersion": 1,
@@ -23,21 +23,21 @@
       "url": "https://www.njtransit.com/rail_data.zip"
     },
     {
-      "bytes": 73798445,
+      "bytes": 49855968,
       "name": "njtransit-bus",
-      "sha256": "8537cef9584e7119c676cc2aa1df204d0bcbf40916fa85e28a9b934817c4600d",
+      "sha256": "3e52d8974e4a27cc0b6a9e864b1be2ec610e49ab24b70b781014bc2530ea552e",
       "url": "https://www.njtransit.com/bus_data.zip"
     },
     {
-      "bytes": 1691804,
+      "bytes": 1723922,
       "name": "lirr",
-      "sha256": "e0945a4485d9f25b06ff40ad74a5d212f766eb5061cdd6988a77091757034bfe",
+      "sha256": "3d5d3d23cc8cb2ed34759206a792e88b827b72a69678cc03375816b728113f91",
       "url": "https://rrgtfsfeeds.s3.amazonaws.com/gtfslirr.zip"
     },
     {
-      "bytes": 3325226,
+      "bytes": 3522888,
       "name": "metro-north",
-      "sha256": "eb0128cb3d6e51fc330755af91770ba257d19dea2dda581b7f5416802beb93d6",
+      "sha256": "35dab2636eca1ea3001da53de1c43a5d8a67915d0a279e651112a655387246c7",
       "url": "https://rrgtfsfeeds.s3.amazonaws.com/gtfsmnr.zip"
     },
     {
@@ -53,9 +53,9 @@
       "url": "https://data.trilliumtransit.com/gtfs/path-nj-us/path-nj-us.zip"
     },
     {
-      "bytes": 18656136,
+      "bytes": 18696445,
       "name": "amtrak",
-      "sha256": "cc645c18b6c950628399ba7e4014af0d782015fb2656d561668ac5e61b5722f2",
+      "sha256": "88c7bce39ac15ea58b8d47aa4ff3ddee963db3bcb91cebd15599b11deb2f72a3",
       "url": "https://content.amtrak.com/content/gtfs/GTFS.zip"
     },
     {
@@ -71,9 +71,9 @@
       "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip"
     },
     {
-      "bytes": 25709,
+      "bytes": 26904,
       "name": "vre",
-      "sha256": "0f6bd7af208a4fd1e2fedcbbb809dc0225da788345ec19b702b6dfad8a53062a",
+      "sha256": "9e530332d6d483f30766ba99714214a5c3af6ead64438b547372bcef147e4930",
       "url": "https://gtfs.vre.org/containercdngtfsupload/google_transit.zip"
     },
     {
