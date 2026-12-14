@@ -1,12 +1,12 @@
 {
   "agency": "njtransitRail",
   "builderAgency": "njtransit",
-  "generatedAt": "2026-12-10T14:23:48Z",
+  "generatedAt": "2026-12-14T01:51:49Z",
   "gitSha": "ae8a125a48a3ed9a30d33969179a85b27ef44ee5",
   "raptor": {
-    "bytes": 8939084,
+    "bytes": 8904905,
     "path": "data/njtransitRail/raptor_pack.hsrp",
-    "sha256": "d83bb2374ca883d72ab7421c89f1f31ace4b114c5cb2cb1fedb491a4f78c7cf6",
+    "sha256": "fc0ccfb760c78f0109afb19bfe39c63cab7b7ab6e2c5c0fd88201863f0a6a9d0",
     "url": "https://snooplsm.github.io/njrails/data/njtransitRail/raptor_pack.hsrp"
   },
   "schemaVersion": 1,
@@ -29,15 +29,15 @@
       "url": "https://www.njtransit.com/bus_data.zip"
     },
     {
-      "bytes": 1723922,
+      "bytes": 1723845,
       "name": "lirr",
-      "sha256": "3d5d3d23cc8cb2ed34759206a792e88b827b72a69678cc03375816b728113f91",
+      "sha256": "0fac7d6e4cfec3e54faeb813e469352e09bff45897d2680fae2459c4a59c9e63",
       "url": "https://rrgtfsfeeds.s3.amazonaws.com/gtfslirr.zip"
     },
     {
-      "bytes": 3522888,
+      "bytes": 3342294,
       "name": "metro-north",
-      "sha256": "35dab2636eca1ea3001da53de1c43a5d8a67915d0a279e651112a655387246c7",
+      "sha256": "b2b489fa676963687dd61d67655345cc465df39a1ebb7066f7aae0f68552adcb",
       "url": "https://rrgtfsfeeds.s3.amazonaws.com/gtfsmnr.zip"
     },
     {
@@ -53,9 +53,9 @@
       "url": "https://data.trilliumtransit.com/gtfs/path-nj-us/path-nj-us.zip"
     },
     {
-      "bytes": 18696445,
+      "bytes": 18693223,
       "name": "amtrak",
-      "sha256": "88c7bce39ac15ea58b8d47aa4ff3ddee963db3bcb91cebd15599b11deb2f72a3",
+      "sha256": "0833f8edeabffd6ce1cda0847705f654f32a4c89ea134a34ef9e772ee06d5655",
       "url": "https://content.amtrak.com/content/gtfs/GTFS.zip"
     },
     {
@@ -71,9 +71,9 @@
       "url": "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip"
     },
     {
-      "bytes": 26904,
+      "bytes": 26905,
       "name": "vre",
-      "sha256": "9e530332d6d483f30766ba99714214a5c3af6ead64438b547372bcef147e4930",
+      "sha256": "83f88eaa87d9fa88a1fbf34590d6db8555746ea5011b9ca3a56136c35d3162af",
       "url": "https://gtfs.vre.org/containercdngtfsupload/google_transit.zip"
     },
     {
@@ -95,33 +95,33 @@
       "url": "https://dartfirststate.com/RiderInfo/Routes/gtfs_data/dartfirststate_de_us.zip"
     },
     {
-      "bytes": 6245627,
+      "bytes": 6270353,
       "name": "mdot-local-bus",
-      "sha256": "249706d76e1e926a07905c7781226147c0b7950ff6812ad8d51187a5651bfb92",
+      "sha256": "b4c08993e281bddb0b5d73454c4caadd62189f11a39eef01be5812b66ed3ef0e",
       "url": "https://feeds.mta.maryland.gov/gtfs/local-bus"
     },
     {
       "bytes": 834082,
       "name": "mdot-light-rail",
-      "sha256": "b5882b14720f5014009f9864882653220f9aba579d484941a13f2e33d07a08af",
+      "sha256": "2f837b8b9f9d9a5740fb8b8b897777ed3ae3671b2a84064d2a4c4771e70491fe",
       "url": "https://feeds.mta.maryland.gov/gtfs/light-rail"
     },
     {
-      "bytes": 56255,
+      "bytes": 56256,
       "name": "mdot-metro",
-      "sha256": "2b460ffab52a6a5e8a185094a7eac877740e23495507c8c0034cbf9b0ba3b4fb",
+      "sha256": "aff3faea1233ff34e9237e2598228eb42709b0d3191f3752d7f4d8636b0650c1",
       "url": "https://feeds.mta.maryland.gov/gtfs/metro"
     },
     {
-      "bytes": 263035,
+      "bytes": 262938,
       "name": "marc",
-      "sha256": "abfef0a980903baf55fad38d90f73a52615050745f2be0ff6e7129df949651e5",
+      "sha256": "6296d8e7b754895240f7c3db7f5ea01b0e1c905dc1bf89187f2e5b1a65d161e7",
       "url": "https://feeds.mta.maryland.gov/gtfs/marc"
     },
     {
-      "bytes": 1648429,
+      "bytes": 1645577,
       "name": "mdot-commuter-bus",
-      "sha256": "f24a783ad21575bc026eabd360d4cef16969f3d6fc7501c2260976251c2ff896",
+      "sha256": "162290e8c9910f7f62908d30ef28d684eca51143c206eddde4a3c155d7579d2e",
       "url": "https://feeds.mta.maryland.gov/gtfs/commuter-bus"
     }
   ]
