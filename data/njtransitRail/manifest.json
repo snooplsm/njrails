@@ -1,14 +1,32 @@
 {
   "agency": "njtransitRail",
   "builderAgency": "njtransit",
-  "generatedAt": "2026-12-18T14:37:22Z",
-  "gitSha": "59ec7687e5bd0889211632b3c12495d1cbccaefd",
+  "generatedAt": "2026-12-18T15:00:40Z",
+  "gitSha": "0543bb0a450e8d855158d843d613a65817ab24a1",
   "raptor": {
-    "bytes": 8549059,
+    "bytes": 9138283,
     "path": "data/njtransitRail/raptor_pack.hsrp",
-    "sha256": "808dc10f2f509a1abaad0eb3790c89192423256f54c61bed364eaa3307b744a0",
+    "sha256": "9994dca3a28862a91a2087892ebd46a031dd83a29d07c367c583d7bd9524092a",
     "url": "https://snooplsm.github.io/njrails/data/njtransitRail/raptor_pack.hsrp"
   },
+  "scheduleBridges": [
+    {
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "septa-rail",
+      "sha256": "a02f0a92fdd56feed3d79b973997a1e808d911cd177224b90ac64979b1444288"
+    },
+    {
+      "dates": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "name": "septa-bus",
+      "sha256": "5104105459afb59680843cb1492f27e67abb32778d2e42fe56af65db1a21b64d"
+    }
+  ],
   "schemaVersion": 1,
   "source": {
     "bytes": 3241841,
