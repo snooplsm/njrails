@@ -5,9 +5,10 @@
   "gitSha": "0543bb0a450e8d855158d843d613a65817ab24a1",
   "raptor": {
     "bytes": 9138283,
+    "contentSha256": "58ac1f56fdee74bc754cf8a378686b180383bab2126823237b7ce74ea2d66e21",
     "path": "data/njtransitRail/raptor_pack.hsrp",
     "sha256": "9994dca3a28862a91a2087892ebd46a031dd83a29d07c367c583d7bd9524092a",
-    "url": "https://snooplsm.github.io/njrails/data/njtransitRail/raptor_pack.hsrp"
+    "url": "https://github.com/snooplsm/njrails/releases/download/schedule-9994dca3a28862a91a2087892ebd46a031dd83a29d07c367c583d7bd9524092a/raptor_pack.hsrp"
   },
   "scheduleBridges": [
     {
